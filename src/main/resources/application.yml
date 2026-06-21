@@ -1,0 +1,18 @@
+server.port: 8080
+
+springdoc.api-docs.path: /v3/api-docs
+springdoc.swagger-ui.path: /swagger-ui.html
+springdoc.swagger-ui.operations-sorter: alpha
+springdoc.swagger-ui.tags-sorter: alpha
+springdoc.writer-with-default-pretty-printer: true
+
+spring.datasource.url: jdbc:postgresql://localhost:5432/bank_db
+spring.datasource.username: postgres
+spring.datasource.password: postgres
+
+spring.liquibase.change-log: classpath:db.changelog-master.yaml
+
+jwt.secret: my-super-secret-key-for-bank-project-2026
+jwt.expiration: 86400000
+
+app.encryption-key: "BankSecretKey123"

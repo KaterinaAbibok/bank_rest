@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  liquibase:
+    change-log: classpath:db.changelog-master.yaml
+    enabled: true
+
+jwt:
+  secret: test-jwt-secret-key-for-testing-purposes-only
+  expiration: 86400000
+
+app:
+  encryption-key: TestKey1234567890123456789012345
+
+logging:
+  level:
+    root: WARN
+    com.bankcards: INFO
